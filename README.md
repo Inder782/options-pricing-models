@@ -4,7 +4,7 @@ A simple and interactive options pricing calculator built with Streamlit, implem
 
 ## Preview
 
-![App Preview](\assets\ui_options.png)
+![App Preview](assets/ui_options.png)
 
 ## Features
 
